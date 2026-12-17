@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">👋 Hi, I’m João Marcos Sandes de Argôlo<br>🎓 Management and Technology Professional<br>💻 building practical solutions.</p>
+<p align="left">👋 Hi, I’m João Marcos Sandes de Argôlo<br>🎓 Management and Technology Professional<br>💻 Building practical solutions.</p>
 
 ###
 
